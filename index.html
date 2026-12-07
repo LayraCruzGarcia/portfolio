@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Layra Garcia | Desenvolvedora</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+
+  --bg: #0b0b12;
+
+  --card: #151522;
+
+  --purple: #9b80ff;
+
+  --text: #f5f3ff;
+
+  --muted: #aaa8bc;
+
+}
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  background: var(--bg);
+
+  color: var(--text);
+
+  font-family: 'Inter', sans-serif;
+
+  line-height: 1.7;
+
+}
+
+.container {
+
+  width: 88%;
+
+  max-width: 1100px;
+
+  margin: auto;
+
+}
+
+header {
+
+  padding: 25px 0;
+
+  border-bottom: 1px solid #252436;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+.logo {
+
+  font-size: 23px;
+
+  font-weight: 800;
+
+  color: var(--purple);
+
+}
+
+nav a {
+
+  color: var(--muted);
+
+  text-decoration: none;
+
+  margin-left: 22px;
+
+  font-size: 14px;
+
+}
+
+nav a:hover {
+
+  color: var(--purple);
+
+}
+
+.hero {
+
+  min-height: 570px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  max-width: 760px;
+
+  padding: 100px 0;
+
+}
+
+.tag {
+
+  color: var(--purple);
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  margin-bottom: 20px;
+
+}
+
+h1 {
+
+  font-size: clamp(40px, 7vw, 72px);
+
+  line-height: 1.12;
+
+  margin-bottom: 25px;
+
+}
+
+h1 span {
+
+  color: var(--purple);
+
+}
+
+.hero p, .section-description {
+
+  color: var(--muted);
+
+  font-size: 17px;
+
+  max-width: 650px;
+
+}
+
+.buttons {
+
+  display: flex;
+
+  gap: 15px;
+
+  margin-top: 32px;
+
+  flex-wrap: wrap;
+
+}
+
+.btn {
+
+  padding: 13px 23px;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  font-size: 14px;
+
+  transition: .3s;
+
+}
+
+.primary {
+
+  background: var(--purple);
+
+  color: #100d1c;
+
+}
+
+.secondary {
+
+  border: 1px solid #45415d;
+
+  color: white;
+
+}
+
+.btn:hover {
+
+  transform: translateY(-3px);
+
+  opacity: .85;
+
+}
+
+section {
+
+  padding: 85px 0;
+
+}
+
+.section-title {
+
+  font-size: 32px;
+
+  margin-bottom: 12px;
+
+}
+
+.section-title span {
+
+  color: var(--purple);
+
+}
+
+.grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+
+  margin-top: 35px;
+
+}
+
+.card {
+
+  background: var(--card);
+
+  border: 1px solid #282638;
+
+  border-radius: 14px;
+
+  padding: 27px;
+
+  transition: .3s;
+
+}
+
+.card:hover {
+
+  border-color: var(--purple);
+
+  transform: translateY(-5px);
+
+}
+
+.card h3 {
+
+  margin-bottom: 12px;
+
+  font-size: 19px;
+
+}
+
+.card p {
+
+  color: var(--muted);
+
+  font-size: 14px;
+
+}
+
+.skills {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin-top: 30px;
+
+}
+
+.skill {
+
+  background: #1c1a2b;
+
+  border: 1px solid #39334f;
+
+  color: #c7b9ff;
+
+  padding: 10px 17px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+}
+
+.project {
+
+  border-left: 3px solid var(--purple);
+
+}
+
+footer {
+
+  border-top: 1px solid #252436;
+
+  text-align: center;
+
+  padding: 35px 0;
+
+  color: var(--muted);
+
+  font-size: 13px;
+
+}
+
+@media(max-width: 650px) {
+
+  nav {
+
+    flex-direction: column;
+
+    gap: 15px;
+
+  }
+
+  nav a {
+
+    margin: 0 7px;
+
+    font-size: 12px;
+
+  }
+
+  .grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .hero {
+
+    min-height: 500px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="container">
+
+    <nav>
+
+      <div class="logo">layra.dev</div>
+
+      <div>
+
+        <a href="#sobre">Sobre</a>
+
+        <a href="#habilidades">Habilidades</a>
+
+        <a href="#projetos">Projetos</a>
+
+        <a href="#contato">Contato</a>
+
+      </div>
+
+    </nav>
+
+  </div>
+
+</header>
+
+<main>
+
+  <div class="container">
+
+    <div class="hero">
+
+      <div class="tag">OLÁ, EU SOU A LAYRA 👋</div>
+
+      <h1>
+
+        Transformando ideias
+
+        em soluções <span>digitais.</span>
+
+      </h1>
+
+      <p>
+
+        Estudante de Gestão da Tecnologia da Informação,
+
+        interessada em desenvolvimento de software,
+
+        tecnologia e inovação. Atualmente construindo
+
+        minha jornada como desenvolvedora.
+
+      </p>
+
+      <div class="buttons">
+
+        <a href="#projetos" class="btn primary">
+
+          Ver meus projetos
+
+        </a>
+
+        <a href="#contato" class="btn secondary">
+
+          Entre em contato
+
+        </a>
+
+      </div>
+
+    </div>
+
+    <section id="sobre">
+
+      <h2 class="section-title">
+
+        Sobre <span>mim.</span>
+
+      </h2>
+
+      <p class="section-description">
+
+        Sou uma estudante de tecnologia que acredita
+
+        no aprendizado contínuo e no poder da programação
+
+        para resolver problemas reais.
+
+        Estou desenvolvendo meus conhecimentos em
+
+        programação e buscando oportunidades para
+
+        transformar teoria em experiência prática.
+
+      </p>
+
+      <div class="grid">
+
+        <div class="card">
+
+          <h3>🎓 Formação</h3>
+
+          <p>
+
+            Gestão da Tecnologia da Informação
+
+            — Fatec Jahu.
+
+          </p>
+
+        </div>
+
+        <div class="card">
+
+          <h3>💻 Objetivo profissional</h3>
+
+          <p>
+
+            Desenvolver minha carreira na área de
+
+            desenvolvimento de software, com foco
+
+            em back-end.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="habilidades">
+
+      <h2 class="section-title">
+
+        Minhas <span>tecnologias.</span>
+
+      </h2>
+
+      <p class="section-description">
+
+        Conhecimentos que estou desenvolvendo
+
+        durante minha jornada na programação.
+
+      </p>
+
+      <div class="skills">
+
+        <span class="skill">HTML</span>
+
+        <span class="skill">CSS</span>
+
+        <span class="skill">JavaScript</span>
+
+        <span class="skill">Lógica de programação</span>
+
+        <span class="skill">Visualg</span>
+
+        <span class="skill">Git</span>
+
+        <span class="skill">GitHub</span>
+
+        <span class="skill">APIs (em aprendizado)</span>
+
+      </div>
+
+    </section>
+
+    <section id="projetos">
+
+      <h2 class="section-title">
+
+        Meus <span>projetos.</span>
+
+      </h2>
+
+      <p class="section-description">
+
+        Ideias e experiências que fazem parte
+
+        da minha evolução profissional.
+
+      </p>
+
+      <div class="grid">
+
+        <div class="card project">
+
+          <h3>🌱 EcoTech</h3>
+
+          <p>
+
+            Conceito de aplicativo que utiliza
+
+            inteligência artificial para identificar
+
+            resíduos por meio de fotografias e orientar
+
+            sobre o descarte correto.
+
+          </p>
+
+        </div>
+
+        <div class="card project">
+
+          <h3>💻 Estudos em programação</h3>
+
+          <p>
+
+            Desenvolvimento de exercícios e projetos
+
+            práticos envolvendo lógica, algoritmos,
+
+            HTML, CSS e JavaScript.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="contato">
+
+      <h2 class="section-title">
+
+        Vamos conversar<span>?</span>
+
+      </h2>
+
+      <p class="section-description">
+
+        Estou aberta a oportunidades de estágio,
+
+        aprendizado, networking e novos desafios
+
+        na área de tecnologia.
+
+      </p>
+
+      <div class="buttons">
+
+        <a href="mailto:layra.garcia18@gmail.com"
+
+           class="btn primary">
+
+          Enviar e-mail
+
+        </a>
+
+        <a href="https://github.com/LayraCruzGarcia"
+
+           target="_blank"
+
+           class="btn secondary">
+
+          GitHub
+
+        </a>
+
+        <a href="https://www.linkedin.com/in/layra-cruz-garcia-164675188/"
+
+           target="_blank"
+
+           class="btn secondary">
+
+          LinkedIn
+
+        </a>
+
+      </div>
+
+    </section>
+
+  </div>
+
+</main>
+
+<footer>
+
+  © 2026 Layra Garcia · Desenvolvido com HTML, CSS e JavaScript.
+
+</footer>
+
+</body>
+
+</html>
